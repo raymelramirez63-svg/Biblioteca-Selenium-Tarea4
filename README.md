@@ -61,12 +61,16 @@ tests/pages.py         Page Object
 tests/conftest.py      Servidor, navegador, aislamiento y evidencias
 tests/test_*.py        32 escenarios trazables a HU-01 ... HU-05
 docs/                  Material de preparación del tablero y del video
-reports/entrega/       Evidencia de la ejecución verificada, cuando esté disponible
+reports/entrega/       Evidencia de la ejecución verificada, ejecución verificada
 ```
 
 ## Documentación obligatoria y entrega
 
-Las historias incluidas como material de preparación **deben publicarse en Jira o Azure DevOps**. Estos archivos y el README no sustituyen el tablero exigido por la consigna. El video se debe grabar y publicar en YouTube o OneDrive con acceso para el evaluador. No entregar sólo este repositorio.
+Las cinco historias están documentadas en [Jira: tablero KAN](https://raymelramirez63.atlassian.net/jira/software/projects/KAN/boards/1): [HU-01](https://raymelramirez63.atlassian.net/browse/KAN-4), [HU-02](https://raymelramirez63.atlassian.net/browse/KAN-5), [HU-03](https://raymelramirez63.atlassian.net/browse/KAN-6), [HU-04](https://raymelramirez63.atlassian.net/browse/KAN-7) y [HU-05](https://raymelramirez63.atlassian.net/browse/KAN-8). Cada una incluye aceptación, rechazo, escenarios y enlaces a las evidencias.
+
+**Resultado verificado: 32 pruebas aprobadas, 0 fallidas, en 150,96 segundos.** Reporte autocontenido: [reports/entrega/reporte.html](reports/entrega/reporte.html), con 32 capturas incorporadas y [32 PNG independientes](reports/entrega/capturas/). Descargar el HTML y abrirlo en un navegador; la vista de código de GitHub no ejecuta el reporte.
+
+Entorno: Windows, Python 3.12.14, Selenium 4.54.0, Chrome 158.0.8127.37. En el entorno aislado de Codex se usó `python -m pytest --restricted-env` para compatibilidad con el arranque de Chrome. Esta opción desactiva el sandbox sólo en el navegador temporal de pruebas locales; no se usa por defecto ni modifica Chrome personal. Fuera de ese entorno, usar el comando normal.
 
 Ver `docs/ENTREGA.txt` para el estado de los enlaces y `docs/GUION_VIDEO.txt` para la grabación. El informe de esta entrega se conserva separado de las ejecuciones posteriores en `reports/latest`.
 

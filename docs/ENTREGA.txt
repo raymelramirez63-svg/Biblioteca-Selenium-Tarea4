@@ -1,22 +1,15 @@
-TAREA 4 — ENLACES PARA TEXTO EN LÍNEA
+Tarea 4: Pruebas Automatizadas con Selenium
 
-Código: https://github.com/raymelramirez63-svg/Biblioteca-Selenium-Tarea4
-Historias de usuario: PENDIENTE de publicar en Jira o Azure DevOps.
-Video demostrativo: PENDIENTE de grabar y publicar en YouTube o OneDrive.
+Repositorio del proyecto:
+https://github.com/raymelramirez63-svg/Biblioteca-Selenium-Tarea4
 
-No presentar los campos pendientes como enlaces válidos.
+Historias de usuario, criterios de aceptación y rechazo:
+https://raymelramirez63.atlassian.net/jira/software/projects/KAN/boards/1
+Historias: KAN-4, KAN-5, KAN-6, KAN-7 y KAN-8.
 
-COMPROBACIÓN FINAL
-[ ] El repositorio es público y contiene aplicación, pruebas, reporte y capturas.
-[ ] Hay cinco historias reales en Jira/Azure, con criterios de aceptación y rechazo.
-[ ] El profesor puede acceder al tablero: comprobar acceso abierto o su acceso concedido.
-[ ] El video muestra la ejecución real y se abre con los permisos requeridos.
-[ ] Los tres enlaces están pegados en Texto en línea y la tarea figura como enviada.
+Reporte HTML y capturas automáticas:
+https://github.com/raymelramirez63-svg/Biblioteca-Selenium-Tarea4/tree/main/reports/entrega
 
-IMPORTANTE SOBRE EL TABLERO
-Azure DevOps ha retirado la creación de proyectos públicos nuevos.
-Jira Free no permite acceso anónimo. No activar un plan de pago sin decisión del usuario.
-Si se utiliza un proyecto privado, se necesita conceder acceso al profesor y comprobar
-que esta modalidad sea aceptada frente al requisito de acceso público/abierto.
-
-No modificar las entregas después del cierre indicado por el profesor.
+Aplicación web con inicio de sesión y CRUD de libros, desarrollada en Python con Flask y SQLite.
+Automatización mediante Selenium WebDriver: 32 escenarios positivos, negativos y de límites.
+Resultado de la ejecución: 32 pruebas aprobadas, 0 fallidas.
