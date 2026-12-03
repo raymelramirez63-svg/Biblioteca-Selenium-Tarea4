@@ -1,0 +1,55 @@
+GUION DEL VIDEO — BIBLIOTECA SELENIUM
+Duración orientativa: 6 a 9 minutos, según la velocidad de tu equipo.
+
+ANTES DE GRABAR
+1. Abre el repositorio NUEVO Biblioteca-Selenium-Tarea4.
+2. Abre el tablero de Jira/Azure cuando esté publicado. No digas que está listo si aún falta crearlo.
+3. Abre la carpeta del proyecto y una terminal dentro de ella.
+4. Comprueba la grabación de pantalla y micrófono. Evita mostrar cuentas o archivos ajenos al proyecto.
+5. Ejecuta una vez la suite antes de grabar, para descargar el controlador si es necesario.
+6. Abre el reporte generado. No reutilices resultados de una versión distinta sin explicarlo.
+
+0:00 — PRESENTACIÓN
+Mostrar el repositorio nuevo.
+“Hola, en este video presento Biblioteca Selenium, una aplicación web para administrar un catálogo de libros. Partí del dominio de mi proyecto anterior de biblioteca y creé un repositorio independiente para esta tarea. La entrega anterior permanece separada. Esta versión usa Python, Flask y SQLite, y las pruebas están programadas con Selenium WebDriver.”
+
+0:35 — APLICACIÓN
+Inicia abrir_biblioteca.bat y entra a http://127.0.0.1:5000.
+“La aplicación permite iniciar sesión, registrar libros, consultarlos, editar sus datos y eliminarlos con confirmación.”
+Entra con bibliotecario / Biblioteca2026!; registra un libro de ejemplo y muestra el catálogo.
+“Estos son datos de demostración. La aplicación valida título y autor y guarda los cambios en SQLite.”
+
+1:20 — HISTORIAS Y CRITERIOS
+Mostrar el tablero real, una vez creado.
+“Organicé cinco historias: iniciar sesión, registrar, consultar, editar y eliminar. Cada historia tiene criterios de aceptación y rechazo y una relación con sus pruebas automatizadas.”
+Abre HU-02.
+“Por ejemplo, se acepta un título de 1 a 120 caracteres y un autor de 1 a 80. Se rechazan campos vacíos o valores que superen el máximo. Por eso probamos valores normales, espacios en blanco y valores justo en el límite y fuera de él.”
+
+2:10 — CÓDIGO DE PRUEBAS
+Mostrar tests/pages.py, un test de tests/test_crear.py y tests/conftest.py.
+“En pages.py centralizo los elementos de la interfaz. Utilizo esperas explícitas para interactuar cuando el elemento está disponible. Los tests incluyen aserciones que comprueban lo que ve el usuario. Cada caso inicia un navegador independiente y usa una base temporal; las pruebas no borran el catálogo de la aplicación manual.”
+“En conftest.py también capturo una imagen por escenario y la incorporo al informe HTML. No utilizo Selenium IDE.”
+
+3:00 — EJECUCIÓN REAL
+Ejecuta grabar_pruebas.bat, o escribe:
+.\.venv\Scripts\python.exe -m pytest --headed --demo-delay=1
+Graba Chrome y la terminal. Espera a que termine el comando.
+“Voy a ejecutar los 32 escenarios. Hay pruebas positivas, negativas y de límites para los cinco flujos. La base se prepara de forma aislada, y Selenium realiza las acciones del escenario en el navegador.”
+Mientras se ejecuta, señala un mensaje de validación y un cambio de catálogo.
+“En una prueba negativa esperamos que la aplicación rechace los datos. Si ese rechazo ocurre como se esperaba, la prueba pasa.”
+
+5:00 — RESULTADOS Y EVIDENCIAS
+Lee el resultado REAL de la terminal: no afirmes que todos pasaron si hubo errores.
+Abre reports/latest/reporte.html en Chrome y expande varias filas.
+“Este informe muestra el estado, la duración, la historia y el tipo de cada prueba. Aquí se puede abrir la captura automática del escenario. Las imágenes están incorporadas al HTML y también guardadas como PNG.”
+Muestra una prueba positiva, una negativa y una de límites, y la carpeta capturas.
+
+6:00 — CIERRE
+Mostrar repositorio y tablero.
+“La entrega incluye el código en este repositorio, las historias con criterios en el tablero y este video. El reporte y las capturas permiten revisar la ejecución. Antes de entregar, comprobé que los enlaces permitan acceder al evaluador.”
+Pronuncia la última frase sólo después de verificar realmente los permisos.
+
+PUBLICACIÓN
+Sube la grabación a YouTube o OneDrive con el acceso exigido por el profesor.
+Copia el enlace del video en docs/ENTREGA.txt y en el campo Texto en línea del aula junto con GitHub y Jira/Azure.
+El guion no sustituye el video grabado ni su enlace público.

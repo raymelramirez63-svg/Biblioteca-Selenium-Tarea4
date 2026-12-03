@@ -1,0 +1,8 @@
+{% extends 'base.html' %}{% block title %}Iniciar sesión{% endblock %}
+{% block content %}<section class="login-layout"><div class="welcome"><span class="eyebrow">TU ESPACIO DE LECTURA</span><h1>Cada libro,<br>en su lugar.</h1><p>Organiza tu colección, encuentra tu próxima lectura y mantén tu catálogo al día.</p><div class="book-art" aria-hidden="true"><div>HISTORIAS</div><div>IDEAS</div><div>LECTURAS</div></div></div>
+<section class="card login-card"><span class="eyebrow">BIENVENIDO</span><h2>Iniciar sesión</h2><p class="muted">Accede para administrar tu biblioteca.</p>
+<form method="post" novalidate><input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+<label for="usuario">Usuario</label><input id="usuario" name="usuario" autocomplete="username" aria-describedby="usuario-help"><small id="usuario-help">Entre 3 y 32 caracteres.</small>
+<label for="clave">Contraseña</label><input type="password" id="clave" name="clave" autocomplete="current-password" aria-describedby="clave-help"><small id="clave-help">Entre 8 y 64 caracteres.</small>
+<button class="button full" id="login-submit">Entrar a mi biblioteca</button></form>
+<div class="demo"><strong>Cuenta de demostración local</strong><br>Usuario: <code>bibliotecario</code><br>Contraseña: <code>Biblioteca2026!</code></div></section></section>{% endblock %}

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}Biblioteca{% endblock %} · Biblioteca Selenium</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body>
+<header class="topbar"><a class="brand" href="{{ url_for('catalogo') }}"><span class="brand-icon">B</span> Biblioteca <span class="brand-tag">PERSONAL</span></a>
+{% if session.usuario %}<div class="account"><span>{{ session.usuario }}</span><form method="post" action="{{ url_for('logout') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button class="link-button" id="logout">Cerrar sesión</button></form></div>{% endif %}</header>
+<main>{% for category, message in get_flashed_messages(with_categories=true) %}<div class="notice {{ category }}" role="status" id="message">{{ message }}</div>{% endfor %}
+{% if error %}<div class="notice error" role="alert" id="error">{{ error.description if error.description is defined else error }}</div>{% endif %}
+{% block content %}{% endblock %}</main>
+<footer>Biblioteca personal · Catálogo de libros <span>Python + SQLite</span></footer>
+</body></html>
